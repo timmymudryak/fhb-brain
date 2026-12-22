@@ -18,3 +18,9 @@ Use [[How rules change]] to tell a correction from a proposed policy.
 ## Check a save
 
 Open the changed note on GitHub and compare the last sentence with the one in Obsidian. If the sentences differ, keep the app open and check the sync status before editing on a second device.
+
+## Oracle reference copy
+
+Save general procedures as plain Markdown in Team, Decisions, Reference, Playbooks or Templates. Keep note titles free of names, addresses and phone numbers. Keep a stable filename when revising a note. Deletions, renames, unexpected files or private details can hold the entire reference update for review. To retire a method, mark it superseded and direct readers to the current method.
+
+The GitHub vault is the shared editing copy. Oracle reads validated notes for reference. Private records never need to go into this shared folder. Device settings and local checks do not travel with a clone.
