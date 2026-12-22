@@ -14,3 +14,7 @@ Open [[FHB Brain]] to choose a job. After an edit, check the Git status in Obsid
 Keep both versions. Compare the affected paragraphs with the editor, reconcile them and check the final GitHub version. Never force a push. A note that has only been saved locally cannot reach another device until the push finishes.
 
 Use [[How rules change]] to tell a correction from a proposed policy.
+
+## Check a save
+
+Open the changed note on GitHub and compare the last sentence with the one in Obsidian. If the sentences differ, keep the app open and check the sync status before editing on a second device.
